@@ -1,0 +1,2 @@
+class IncorrectArgumentsException(Exception):
+    pass

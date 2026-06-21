@@ -1,0 +1,5 @@
+module : crpt;
+mainEntry : main;
+signature : None;
+name : crpt;
+description : Encrypts text and files via random shift of bits based on supplied key. Not cryptographically secure;
